@@ -10,7 +10,7 @@ Automatically posts your [1001 Albums Generator](https://1001albumsgenerator.com
 
 ## What it posts
 
-Each day, your Discord channel gets a message like this:
+Each day, your  Discord channel gets a message like this:
 
 <img width="568" height="326" alt="image" src="https://github.com/user-attachments/assets/e5f7e4d5-50a7-4def-9d54-bc3e6edaefb5" />
 
